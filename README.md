@@ -73,8 +73,6 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
-
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
@@ -114,10 +112,9 @@ Paste screenshots from the Virtual Lab showing the input voltage and frequency s
 ## MODEL GRAPH
 
 ### Displacement vs output voltage (positive and negative directions)
+<img width="1288" height="417" alt="Screenshot 2026-12-05 225031" src="https://github.com/user-attachments/assets/c6f7c6cb-cdbf-4919-a749-4d2efd1e25bd" />
 
-<img width="1196" height="807" alt="Screenshot 2026-12-05 211656" src="https://github.com/user-attachments/assets/9a6a4128-5755-41dc-a7cb-ca1f3435e313" />
-
-<img width="1512" height="892" alt="Screenshot 2026-12-05 211952" src="https://github.com/user-attachments/assets/eff4c509-98d0-4984-b344-2ebf1b9b6c2e" />
+<img width="1232" height="402" alt="Screenshot 2026-12-05 225058" src="https://github.com/user-attachments/assets/4d071a41-fdba-4909-8b45-22325a7779bc" />
 
 **Figure 4:** LVDT characteristics
 
